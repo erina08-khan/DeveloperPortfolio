@@ -1,0 +1,76 @@
+==================================
+LINUX COMMAND OUTPUTS
+==================================
+
+1. HOME DIRECTORY CONTENTS
+total 160
+drwxr-x--- 21 erinavbox__ erinavbox__ 4096 Dec  2 11:59 .
+drwxr-xr-x  4 root        root        4096 Oct  7 05:18 ..
+-rw-------  1 erinavbox__ erinavbox__ 5484 Dec  2 11:58 .bash_history
+-rw-r--r--  1 erinavbox__ erinavbox__  220 Feb 13  2026 .bash_logout
+-rw-r--r--  1 erinavbox__ erinavbox__ 3771 Feb 13  2026 .bashrc
+drwx------ 15 erinavbox__ erinavbox__ 4096 Oct  3 06:14 .cache
+drwx------ 18 erinavbox__ erinavbox__ 4096 Oct  6 05:09 .config
+-rw-rw-r--  1 erinavbox__ erinavbox__   89 Dec  1 18:21 .gitconfig
+drwx------  2 erinavbox__ erinavbox__ 4096 Dec  2 11:19 .gnupg
+drwx------  4 erinavbox__ erinavbox__ 4096 Oct  2 08:33 .local
+-rw-r--r--  1 erinavbox__ erinavbox__  807 Feb 13  2026 .profile
+drwx------  2 erinavbox__ erinavbox__ 4096 Oct  2 08:32 .ssh
+-rw-r-----  1 erinavbox__ erinavbox__    6 Dec  2 11:58 .vboxclient-clipboard-tty2-control.pid
+-rw-r-----  1 erinavbox__ erinavbox__    5 Dec  2 11:58 .vboxclient-clipboard-tty2-service.pid
+-rw-r-----  1 erinavbox__ erinavbox__    6 Dec  2 11:58 .vboxclient-draganddrop-tty2-control.pid
+-rw-r-----  1 erinavbox__ erinavbox__    6 Dec  2 11:58 .vboxclient-hostversion-tty2-control.pid
+-rw-r-----  1 erinavbox__ erinavbox__    6 Dec  2 11:58 .vboxclient-seamless-tty2-control.pid
+-rw-r-----  1 erinavbox__ erinavbox__    6 Dec  2 11:58 .vboxclient-vmsvga-session-tty2-control.pid
+-rw-r-----  1 erinavbox__ erinavbox__    5 Dec  2 11:58 .vboxclient-vmsvga-session-tty2-service.pid
+drwxr-xr-x  2 erinavbox__ erinavbox__ 4096 Oct  2 08:33 Desktop
+drwxrwxr-x  3 erinavbox__ erinavbox__ 4096 Dec  1 08:22 DeveloperPortfolio
+drwxr-xr-x  2 erinavbox__ erinavbox__ 4096 Oct  2 08:33 Documents
+drwxr-xr-x  2 erinavbox__ erinavbox__ 4096 Oct  9 17:14 Downloads
+drwxr-xr-x  2 erinavbox__ erinavbox__ 4096 Oct  2 08:33 Music
+drwxr-xr-x  3 erinavbox__ erinavbox__ 4096 Oct  3 06:11 Pictures
+drwxrwxr-x  3 erinavbox__ erinavbox__ 4096 Dec  1 18:15 Projects
+drwxr-xr-x  2 erinavbox__ erinavbox__ 4096 Oct  2 08:33 Public
+drwxr-xr-x  2 erinavbox__ erinavbox__ 4096 Oct  2 08:33 Templates
+drwxr-xr-x  2 erinavbox__ erinavbox__ 4096 Oct  2 08:33 Videos
+-rw-rw-r--  1 erinavbox__ erinavbox__  560 Oct  9 17:20 buggy_script.sh
+drwxrwxr-x  2 erinavbox__ erinavbox__ 4096 Oct  9 17:02 cse103_backups
+drwxrwxr-x  4 erinavbox__ erinavbox__ 4096 Nov 13 16:03 cse103_lab
+-rw-rw-r--  1 erinavbox__ erinavbox__    0 Oct  9 17:14 data.csv
+-rwxrwxr-x  1 erinavbox__ erinavbox__  426 Oct  9 17:26 defensive_script.sh
+-rwxrwxr-x  1 erinavbox__ erinavbox__  527 Oct  9 17:24 fixed_script.sh
+-rw-rw-r--  1 erinavbox__ erinavbox__    0 Oct  9 17:14 photo.jpg
+-rw-rw-r--  1 erinavbox__ erinavbox__    0 Oct  9 17:14 script.py
+-rwxrwxr-x  1 erinavbox__ erinavbox__  524 Oct  9 17:13 script5_organizer.sh
+-rwxrwxr-x  1 erinavbox__ erinavbox__  755 Oct  9 17:16 script6_sysreport.sh
+drwx------  6 erinavbox__ erinavbox__ 4096 Oct  9 16:31 snap
+-rw-rw-r--  1 erinavbox__ erinavbox__    0 Oct  9 17:14 song.mp3
+-rw-rw-r--  1 erinavbox__ erinavbox__  919 Oct  9 17:17 system_report.txt
+drwxrwxr-x  3 erinavbox__ erinavbox__ 4096 Nov 13 16:14 ~cse103_lab
+
+2. FIRST 10 RUNNING PROCESSES
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.2  0.6  25472 16824 ?        Ss   11:26   0:06 /usr/lib/systemd/systemd --switched-root --system --deserialize=55
+root           2  0.0  0.0      0     0 ?        S    11:26   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    11:26   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   11:26   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   11:26   0:00 [kworker/R-sync_wq]
+root           6  0.0  0.0      0     0 ?        I<   11:26   0:00 [kworker/R-kvfree_rcu_reclaim]
+root           7  0.0  0.0      0     0 ?        I<   11:26   0:00 [kworker/R-slub_flushwq]
+root           8  0.0  0.0      0     0 ?        I<   11:26   0:00 [kworker/R-netns]
+root          10  0.0  0.0      0     0 ?        I<   11:26   0:00 [kworker/0:0H-kblockd]
+
+3. DISK USAGE
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           516M  2.4M  513M   1% /run
+/dev/sda2        35G  8.6G   25G  27% /
+tmpfs           1.3G     0  1.3G   0% /dev/shm
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.3G  8.0K  1.3G   1% /tmp
+tmpfs           258M   80K  258M   1% /run/user/1000
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+
+4. MEMORY USAGE
+               total        used        free      shared  buff/cache   available
+Mem:           2.5Gi       1.3Gi       138Mi        31Mi       1.3Gi       1.2Gi
+Swap:             0B          0B          0B
