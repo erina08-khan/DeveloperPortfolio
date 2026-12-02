@@ -1,53 +1,58 @@
 
-# Semester-wise Learning Roadmap
+# Personalised Semester-wise Learning Roadmap
 
-**Student:** Erina T. Khan  
+**Student:** Erina T. Khan
 **Course:** BCA – AI & Data Science
 
-## Semester 1 – Programming Foundations
-- Learn Python programming fundamentals.
-- Understand Linux commands and Bash scripting.
-- Learn Git and GitHub version control.
-- Practice basic problem-solving.
-- Complete beginner programming projects.
+## Semester 1 – Current Learning
 
-## Semester 2 – Core Computer Science
-- Strengthen Python programming.
+### Skills Learned
+- Python programming fundamentals.
+- Linux commands and system administration basics.
+- Bash scripting and automation.
+- Git and GitHub version control.
+- REST APIs, JSON and data extraction using jq.
+
+### Tools Used
+- Ubuntu Linux
+- Oracle VirtualBox
+- Git and GitHub
+- Bash Terminal
+- curl and jq
+
+### Capstone Milestone
+Developed DeveloperPortfolio, demonstrating Linux
+administration, shell automation, backup scripts,
+API integration and GitHub version control.
+
+## Semester 2 – Core Development Skills
+
 - Learn Data Structures and Algorithms.
-- Study Object-Oriented Programming.
-- Understand database fundamentals and SQL.
-- Build small database-driven applications.
+- Study Database Management Systems and SQL.
+- Learn HTML, CSS and JavaScript fundamentals.
+- Develop problem-solving and programming skills.
+- Build small web and database-driven projects.
 
-## Semester 3 – Data Science Foundations
-- Learn NumPy and Pandas.
-- Study data cleaning and visualization.
-- Understand statistics and probability.
-- Work with real-world datasets.
-- Complete data analysis projects.
+### Planned Certification
+Complete Cisco Python Essentials 1 certification
+before the end of Semester 2.
 
-## Semester 4 – Artificial Intelligence
-- Understand Machine Learning fundamentals.
-- Learn supervised and unsupervised learning.
-- Explore Scikit-learn.
-- Study model evaluation.
-- Develop machine learning projects.
+## Semester 3 Onwards – Specialisation Track
 
-## Semester 5 – Advanced AI and Development
-- Explore Deep Learning.
-- Learn Neural Networks.
-- Study Natural Language Processing.
-- Explore APIs and application development.
-- Build an AI-powered application.
+**Chosen Track: Artificial Intelligence and Data Science**
 
-## Semester 6 – Career Preparation
-- Develop an advanced portfolio project.
-- Contribute to GitHub repositories.
-- Apply for internships.
-- Prepare for technical interviews.
-- Improve resume and LinkedIn profile.
+- Learn NumPy, Pandas and data visualization.
+- Study statistics and probability.
+- Develop Machine Learning fundamentals.
+- Explore Scikit-learn and model evaluation.
+- Learn Deep Learning and Neural Networks.
+- Explore Natural Language Processing.
+- Build practical AI and Data Science projects.
 
 ## Long-term Career Goals
-- Become proficient in AI and Data Science.
-- Develop practical software engineering skills.
-- Gain industry experience through internships.
-- Build and maintain meaningful technical projects.
+
+- Develop strong programming and analytical skills.
+- Build an impressive technical project portfolio.
+- Gain practical experience through internships.
+- Contribute to open-source projects.
+- Pursue a career in Artificial Intelligence and Data Science.
