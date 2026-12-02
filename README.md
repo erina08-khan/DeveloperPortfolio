@@ -68,3 +68,18 @@ DeveloperPortfolio/
 ---
 
 *Developer Ecosystem Portfolio | BCA – AI \& Data Science*
+
+
+---
+
+## 📸 Project Screenshots
+
+### 1. Backup Automation Demonstration
+![Backup Demo](Screenshots/backup_demo.png)
+
+### 2. GitHub Profile
+![GitHub Profile](Screenshots/github_profile.png)
+
+### 3. LinkedIn Profile
+![LinkedIn Profile](Screenshots/linkedin_profile.png)
+
