@@ -9,7 +9,7 @@ echo "       SYSTEM INFORMATION REPORT"
 echo "=========================================="
 
 echo "Author: Erina Khan"
-echo "Roll Number: REPLACE_WITH_ROLL_NUMBER"
+echo "Roll Number: 2601201043"
 echo "Date: $(date)"
 
 echo ""
