@@ -1,0 +1,24 @@
+==========================================
+       SYSTEM INFORMATION REPORT
+==========================================
+Author: Erina Khan
+Roll Number: REPLACE_WITH_ROLL_NUMBER
+Date: Wed Dec  2 12:11:47 PM UTC 2026
+
+---------- CPU INFORMATION ----------
+CPU(s):                                  2
+Model name:                              11th Gen Intel(R) Core(TM) i3-1115G4 @ 3.00GHz
+
+---------- MEMORY INFORMATION ----------
+Total Memory: 2.5Gi
+Used Memory: 1.3Gi
+
+---------- TOP 3 CPU PROCESSES ----------
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+erinavb+    7272  2.5 13.4 3979332 354960 ?      Ssl  11:58   0:20 /usr/bin/gnome-shell --mode=ubuntu
+root        4248  1.8  1.6 1854856 44160 ?       Ssl  11:40   0:34 /snap/snapd/current/usr/lib/snapd/snapd
+erinavb+    8148  1.0 13.0 1760108 344484 ?      Sl   11:58   0:08 /usr/bin/ptyxis --gapplication-service
+
+==========================================
+Report generated successfully.
+==========================================
